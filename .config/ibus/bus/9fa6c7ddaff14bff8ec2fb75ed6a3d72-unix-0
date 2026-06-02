@@ -1,0 +1,7 @@
+# This file is created by ibus-daemon, please do not modify it.
+# This file allows processes on the machine to find the
+# ibus session bus with the below address.
+# If the IBUS_ADDRESS environment variable is set, it will
+# be used rather than this file.
+IBUS_ADDRESS=unix:path=/home/gaxrusubuntu/.cache/ibus/dbus-XLWvxMDO,guid=e4147145306c483c2627fe156a1e9639
+IBUS_DAEMON_PID=2368
